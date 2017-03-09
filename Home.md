@@ -1,2 +1,1 @@
-This wiki is meant to provide insights and previews into major SoulEngine 2017 features, and not as full documentation. 
-For documentation refer to the GitHub Pages here - [TODO]
+This wiki is meant to provide insights and previews into major SoulEngine 2017 features, and not as documentation, guide, or anything of the sort. For those things refer to the GitHub Pages link. [TODO]
