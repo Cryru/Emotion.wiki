@@ -1,9 +1,10 @@
 [Object-Component System](https://github.com/Cryru/SoulEngine/wiki/)  
+[Simple Animated Textures](https://github.com/Cryru/SoulEngine/wiki/)  
+[Asset Loading and Unloading Manager](https://github.com/Cryru/SoulEngine/wiki/)  
+[Object-Component System](https://github.com/Cryru/SoulEngine/wiki/)
 [Object-Component System](https://github.com/Cryru/SoulEngine/wiki/)  
-[Object-Component System](https://github.com/Cryru/SoulEngine/wiki/)  
-[Object-Component System](https://github.com/Cryru/SoulEngine/wiki/)  
-Simple Animated Textures
-Asset Loading and Unloading Manager
+
+
 Scene System
 Unified Event System [✓]
 Tiled Integration
